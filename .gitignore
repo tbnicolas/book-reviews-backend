@@ -1,0 +1,105 @@
+﻿## =========================
+## .NET / Visual Studio
+## =========================
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug*/
+[Rr]elease*/
+x64/
+x86/
+[Aa]ny [Cc][Pp][Uu]/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio files
+.vs/
+*.user
+*.userosscache
+*.suo
+*.rsuser
+*.userprefs
+*.csproj.user
+
+# Visual Studio cache / temp
+*.cache
+*.tmp
+*.tmp_proj
+*.pidb
+*.pdb
+*.iobj
+*.ipdb
+*.dbmdl
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# NuGet
+*.nupkg
+*.snupkg
+# Usually you DON'T ignore packages for modern NuGet (PackageReference),
+# but for legacy you might:
+# packages/
+
+# Test results / coverage
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+coverage.* 
+**/TestResults/
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# dotnet tooling
+.dotnet/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish
+**/publish/
+**/wwwroot/lib/
+**/wwwroot/dist/
+
+# ASP.NET / IIS Express
+*.vspscc
+*.vssscc
+/.idea/
+iisexpress/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Azure Functions local settings
+local.settings.json
+
+# User-specific / OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Docker
+**/.docker/
+
+# SQL / local db
+*.mdf
+*.ldf
+*.db
+*.sqlite
